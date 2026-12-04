@@ -1,5 +1,0 @@
-Flask
-Flask-SQLAlchemy
-psycopg[binary]
-python-dotenv
-gunicorn
