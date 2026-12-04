@@ -1,0 +1,6 @@
+Flask
+Flask-SQLAlchemy
+psycopg[binary]
+python-dotenv
+gunicorn
+edge-tts>=7.2,<8
